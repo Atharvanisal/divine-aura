@@ -206,7 +206,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-warmBrown-500 gap-4">
-          <p>Copyright © {BRAND.name}</p>
+          <p>© {BRAND.name}</p>
           <p className="flex items-center gap-1 text-warmBrown-400">
             <span>Crafted for elegance & relaxation</span>
           </p>
