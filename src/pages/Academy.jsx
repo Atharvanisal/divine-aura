@@ -72,11 +72,11 @@ export default function Academy() {
         <Reveal variant="fade-up" duration={1050} delay={480} className="w-full sm:w-auto">
           <div className="pt-2 flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-4 w-full sm:w-auto">
             <Button
-              to={`/contact?service=Academy%3A+${encodeURIComponent(ACADEMY_COURSE.title)}`}
+              to={`/contact?service=Academy%3A+${encodeURIComponent('Basic Beauty Parlour Course')}`}
               size="lg"
               className="w-full sm:w-auto"
             >
-              <span>Enquire About Course</span>
+              <span>Enquire About Courses</span>
               <ArrowRight className="w-4 h-4 ml-1" />
             </Button>
             <a
@@ -126,11 +126,11 @@ export default function Academy() {
                     Curriculum & Training Modules
                   </span>
                   <h3 className="font-serif text-2xl sm:text-3xl text-espresso mt-1">
-                    11-Point Course Syllabus
+                    11-Point Courses Syllabus
                   </h3>
                 </div>
                 <Button
-                  to={`/contact?service=Academy%3A+${encodeURIComponent(ACADEMY_COURSE.title)}`}
+                  to={`/contact?service=Academy%3A+${encodeURIComponent('Basic Beauty Parlour Course')}`}
                   size="md"
                 >
                   <span>Enquire Now</span>
@@ -341,7 +341,7 @@ export default function Academy() {
               <Reveal variant="fade-up" duration={950} delay={480}>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
                   <Button
-                    to={`/contact?service=Academy%3A+${encodeURIComponent(ACADEMY_COURSE.title)}`}
+                    to={`/contact?service=Academy%3A+${encodeURIComponent('Basic Beauty Parlour Course')}`}
                     variant="light"
                     size="lg"
                     className="w-full sm:w-auto font-semibold !text-[#75561E] hover:!bg-[#FAF6F0] shadow-lg hover:shadow-xl transition-all duration-300"

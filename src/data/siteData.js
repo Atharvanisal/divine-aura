@@ -183,7 +183,7 @@ export const SERVICES_DATA = [
 ];
 
 export const ACADEMY_COURSE = {
-  title: "Basic Beauty Parlour Course",
+  title: "Basic Beauty Parlour Courses",
   tagline: "Comprehensive Professional Training",
   description: "Comprehensive foundational beauty training designed to teach essential salon techniques, hygiene protocols, and practical client styling under dedicated mentorship.",
   syllabus: [

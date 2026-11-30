@@ -150,7 +150,7 @@ export default function Footer() {
                       to="/academy"
                       className="block hover:text-[#9E7A38] transition-colors cursor-pointer"
                     >
-                      Basic Beauty Parlour Course
+                      Basic Beauty Parlour Courses
                     </Link>
                   </li>
                 </ul>
